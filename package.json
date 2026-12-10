@@ -1,0 +1,32 @@
+{
+  "name": "xsscheck",
+  "version": "0.1.0",
+  "description": "Audit code for cross-site scripting sinks: innerHTML, document.write, eval, dangerouslySetInnerHTML, and unescaped template injection",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "xsscheck": "bin/xsscheck.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "xss",
+    "security",
+    "audit",
+    "injection",
+    "linter",
+    "web"
+  ],
+  "license": "MIT",
+  "author": "Siddharth Srivastava"
+}
